@@ -1,35 +1,35 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png">
-  <img src="assets/banner-animado.webp" width="100%" alt="Bru Z. Dados que viram decisão, com design. Turning data into decisions, by design. O Davi de Michelangelo faz uma bola de chiclete rosa ao lado de uma janela de código.">
+  <img src="assets/banner-animado.webp" width="100%" alt="Bru Z. Sites, sistemas e agentes de IA. Websites, systems and AI agents. O Davi de Michelangelo faz uma bola de chiclete rosa ao lado de uma janela de código.">
 </picture>
 
 <br>
 
 <p align="center">
-  <img src="assets/stack/power-bi.svg" height="32" alt="Power BI">
-  <img src="assets/stack/dax.svg" height="32" alt="DAX">
-  <img src="assets/stack/sql.svg" height="32" alt="SQL">
-  <img src="assets/stack/python.svg" height="32" alt="Python">
-  <img src="assets/stack/pandas.svg" height="32" alt="pandas">
-  <img src="assets/stack/claude.svg" height="32" alt="Claude">
-  <img src="assets/stack/github-actions.svg" height="32" alt="GitHub Actions">
   <img src="assets/stack/html.svg" height="32" alt="HTML">
   <img src="assets/stack/css.svg" height="32" alt="CSS">
   <img src="assets/stack/javascript.svg" height="32" alt="JavaScript">
+  <img src="assets/stack/python.svg" height="32" alt="Python">
+  <img src="assets/stack/sql.svg" height="32" alt="SQL">
+  <img src="assets/stack/claude.svg" height="32" alt="Claude">
+  <img src="assets/stack/github-actions.svg" height="32" alt="GitHub Actions">
+  <img src="assets/stack/power-bi.svg" height="32" alt="Power BI">
+  <img src="assets/stack/dax.svg" height="32" alt="DAX">
+  <img src="assets/stack/pandas.svg" height="32" alt="pandas">
 </p>
 
 <details open>
-<summary><b>🇧🇷 Português</b></summary>
+<summary><b><img src="assets/bandeira-br.svg" height="14" alt=""> Português</b></summary>
 
-Oi, eu sou a Bru! 🩷 Vim do design gráfico e hoje trabalho com dados, automação e IA, do banco de dados à tela.
+Oi, eu sou a Bru! 🩷 Crio sites, sistemas e agentes de IA, unindo código, dados e o olhar de quem veio do design gráfico.
 
 | Área | Na prática |
 |---|---|
-| 📊 **Dados** | Modelagem, análise e dashboards em Power BI |
-| ⚙️ **Automação** | Integrações com APIs e rotinas que rodam sozinhas |
+| 💻 **Full stack** | Páginas, sites e sistemas, do back-end ao front-end |
 | 🤖 **IA** | Agentes, bases de conhecimento e fluxos com Claude |
-| 🎨 **Design** | Visualização de dados, interfaces e identidade visual |
-| 💻 **Full stack** | Sites e aplicações, do back-end ao front-end |
+| 📊 **Dados** | Modelagem, análise e dashboards em Power BI |
+| 🎨 **Design** | Interfaces, identidade visual e visualização de dados |
+| ⚙️ **Automação** | Integrações com APIs e rotinas que rodam sozinhas |
 
 <img src="assets/divisoria.png" width="100%" alt="">
 
@@ -43,17 +43,17 @@ Oi, eu sou a Bru! 🩷 Vim do design gráfico e hoje trabalho com dados, automa�
 </details>
 
 <details>
-<summary><b>🇺🇸 English</b></summary>
+<summary><b><img src="assets/bandeira-us.svg" height="14" alt=""> English</b></summary>
 
-Hi, I'm Bru! 🩷 I started out in graphic design and now work with data, automation and AI, from the database to the screen.
+Hi, I'm Bru! 🩷 I build websites, systems and AI agents, bringing together code, data and an eye trained in graphic design.
 
 | Area | In practice |
 |---|---|
-| 📊 **Data** | Modeling, analysis and Power BI dashboards |
-| ⚙️ **Automation** | API integrations and routines that run on their own |
+| 💻 **Full stack** | Pages, websites and systems, back end to front end |
 | 🤖 **AI** | Agents, knowledge bases and workflows with Claude |
-| 🎨 **Design** | Data visualization, interfaces and visual identity |
-| 💻 **Full stack** | Websites and applications, back end to front end |
+| 📊 **Data** | Modeling, analysis and Power BI dashboards |
+| 🎨 **Design** | Interfaces, visual identity and data visualization |
+| ⚙️ **Automation** | API integrations and routines that run on their own |
 
 <img src="assets/divisoria.png" width="100%" alt="">
 
