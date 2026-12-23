@@ -1,6 +1,8 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png">
-  <img src="assets/banner-animado.webp" width="100%" alt="Bru Z. Sites, sistemas e agentes de IA. Websites, systems and AI agents. O Davi de Michelangelo faz uma bola de chiclete rosa ao lado de uma janela de código.">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-escuro.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-claro.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro-animado.webp">
+  <img src="assets/banner-claro-animado.webp" width="100%" alt="Bru Z. Sites, sistemas, dados e agentes de IA. Websites, systems, data and AI agents. O Davi de Michelangelo faz uma bola de chiclete rosa ao lado de uma janela de código.">
 </picture>
 
 <br>
@@ -65,6 +67,19 @@ Hi, I'm Bru! 🩷 I build websites, systems and AI agents, bringing together cod
 - 🏅 Microsoft certifications: Power BI Data Analyst and Power Platform Fundamentals
 
 </details>
+
+<br>
+
+<a href="https://github.com/bru-z/aurora-gazette"><img src="assets/cartao-aurora.png" width="100%" alt="Projeto em destaque: Aurora Gazette, seu jornal diário escrito por IA. Featured project: your daily newspaper, written by AI."></a>
+
+<img src="assets/cartao-mythos.png" width="100%" alt="Em construção: Mythos, um site de mitologia greco-romana, com lendas e jogos. In progress: a website about Greek and Roman mythology.">
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bru-z/bru-z/output/cobrinha-escura.svg">
+  <img src="https://raw.githubusercontent.com/bru-z/bru-z/output/cobrinha-clara.svg" width="100%" alt="Uma cobrinha rosa percorre o gráfico de contribuições. A pink snake eats the contribution graph.">
+</picture>
 
 <p align="center">
   <img src="assets/cupido.png" width="140" alt="">
