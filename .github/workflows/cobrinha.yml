@@ -1,0 +1,36 @@
+name: Cobrinha
+
+# Desenha a cobrinha que come o gráfico de contribuições e guarda no ramo "output".
+on:
+  schedule:
+    - cron: "17 7 * * *"   # todo dia, 4h17 em Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/cobrinha.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  desenhar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      # Versão fixada (v3.5.0) por segurança
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/cobrinha-escura.svg?color_snake=#ffdce4&color_dots=#231629,#6b3450,#a8506f,#e0788f,#f9a1a9
+            dist/cobrinha-clara.svg?color_snake=#5a2c42&color_dots=#fbe9ed,#ffc9ce,#f9a1a9,#e8698a,#b8436a
+
+      - name: Guardar no ramo output
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b output
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Atualiza a cobrinha"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
