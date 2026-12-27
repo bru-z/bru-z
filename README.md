@@ -72,6 +72,8 @@ Hi, I'm Bru! 🩷 I build websites, systems and AI agents, bringing together cod
 
 <a href="https://github.com/bru-z/aurora-gazette"><img src="assets/cartao-aurora.png" width="100%" alt="Projeto em destaque: Aurora Gazette, seu jornal diário escrito por IA. Featured project: your daily newspaper, written by AI."></a>
 
+<a href="https://github.com/bru-z/rosalba"><img src="assets/cartao-rosalba.png" width="100%" alt="Projeto em destaque: Rosalba, peças prontas para montar a sua página. Featured project: ready-made components to build your page."></a>
+
 <img src="assets/cartao-mythos.png" width="100%" alt="Em construção: Mythos, um site de mitologia greco-romana, com lendas e jogos. In progress: a website about Greek and Roman mythology.">
 
 <br>
