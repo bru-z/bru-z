@@ -91,6 +91,12 @@ Hi, I'm Bru! 🩷 I build websites, systems and AI agents, bringing together cod
   <b>✨ <a href="https://bru-z.github.io/ateneu-e-cia/">Ver ao vivo · See it live</a></b>
 </p>
 
+<a href="https://github.com/bru-z/ateneu-loja"><img src="assets/cartao-ateneu-loja.png" width="100%" alt="Versão completa: Ateneu &amp; Cia., com estoque, pagamento e painel. Full version: the bookshop with stock, payments and a shop panel."></a>
+
+<p align="center">
+  <b>✨ <a href="https://ateneu-loja.pages.dev/">Ver a loja · See the shop</a></b> &nbsp;·&nbsp; <b>🗝️ <a href="https://ateneu-loja.pages.dev/painel">Abrir o painel · Open the panel</a></b>
+</p>
+
 <br>
 
 <picture>
