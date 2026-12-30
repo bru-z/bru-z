@@ -78,6 +78,21 @@ Hi, I'm Bru! 🩷 I build websites, systems and AI agents, bringing together cod
 
 <br>
 
+<h3 align="center">💼 Portfólio · Portfolio</h3>
+
+<p align="center">
+  Sites de negócios fictícios, para mostrar o que posso criar para o seu.<br>
+  <i>Websites for made-up businesses, to show what I can create for yours.</i>
+</p>
+
+<a href="https://github.com/bru-z/ateneu-e-cia"><img src="assets/cartao-ateneu.png" width="100%" alt="Projeto-conceito: Ateneu &amp; Cia., livraria de clássicos, com pedido pelo WhatsApp. Concept project: a bookshop that takes orders on WhatsApp."></a>
+
+<p align="center">
+  <b>✨ <a href="https://bru-z.github.io/ateneu-e-cia/">Ver ao vivo · See it live</a></b>
+</p>
+
+<br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bru-z/bru-z/output/cobrinha-escura.svg">
   <img src="https://raw.githubusercontent.com/bru-z/bru-z/output/cobrinha-clara.svg" width="100%" alt="Uma cobrinha rosa percorre o gráfico de contribuições. A pink snake eats the contribution graph.">
